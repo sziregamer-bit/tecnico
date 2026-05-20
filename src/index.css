@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-surface text-on-surface antialiased min-h-screen flex;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
